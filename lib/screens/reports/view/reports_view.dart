@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:masrofy/core/constants.dart';
-import 'package:masrofy/core/utills/custom_app_bar.dart';
 import 'package:masrofy/screens/home/view/widgets/in_pie_and_statistics.dart';
 import 'package:masrofy/screens/home/view/widgets/out_pie_and_statistics.dart';
 import 'package:masrofy/screens/home/view/widgets/smart_alert.dart';
@@ -18,10 +17,7 @@ class AnalyticsAndReportsView extends StatelessWidget {
         automaticallyImplyLeading: false,
         backgroundColor: kPrimaryColor,
         elevation: 0,
-        title: CustomAppBar(
-          width: width,
-          text: 'Analytics',
-        ),
+        title:Text('Analytics')
       ),
 
       body: SafeArea(

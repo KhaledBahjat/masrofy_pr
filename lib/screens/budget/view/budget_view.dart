@@ -45,10 +45,6 @@ class _BudgetViewState extends State<BudgetView> {
         automaticallyImplyLeading: false,
         backgroundColor: kPrimaryColor,
         elevation: 0,
-        title: CustomAppBar(
-          width: width,
-          text: 'Budget',
-        ),
       ),
 
       body: SingleChildScrollView(
@@ -93,21 +89,15 @@ class _BudgetViewState extends State<BudgetView> {
             // LIST OF TRANSACTIONS
             if (allTransactions.isEmpty)
               Padding(
-                padding: EdgeInsets.symmetric(
-                  vertical: height * 0.06,
-                ),
+                padding: EdgeInsets.symmetric(vertical: height * 0.06),
                 child: const Center(
                   child: Text(
                     "No transactions found",
-                    style: TextStyle(
-                      color: Colors.grey,
-                      fontSize: 16,
-                    ),
+                    style: TextStyle(color: Colors.grey, fontSize: 16),
                   ),
                 ),
               )
             else
-            
               ListView.builder(
                 shrinkWrap: true,
                 physics: const NeverScrollableScrollPhysics(),
@@ -115,8 +105,7 @@ class _BudgetViewState extends State<BudgetView> {
                 itemBuilder: (context, index) {
                   final transaction = filteredTransactions[index];
 
-                  final isExpense =
-                      transaction.transactionType == 'expense';
+                  final isExpense = transaction.transactionType == 'expense';
 
                   return BudgetWidget(
                     type: transaction.transactionType,
@@ -129,9 +118,7 @@ class _BudgetViewState extends State<BudgetView> {
                         : "+£${transaction.amount.toStringAsFixed(0)}",
                     title: transaction.category,
                     place: transaction.description,
-                    icon: MockData.getCategoryIcon(
-                      transaction.category,
-                    ),
+                    icon: MockData.getCategoryIcon(transaction.category),
                   );
                 },
               ),
@@ -147,10 +134,7 @@ class _BudgetViewState extends State<BudgetView> {
                 decoration: const BoxDecoration(
                   color: kDarkGrey,
                   border: Border(
-                    left: BorderSide(
-                      color: Colors.redAccent,
-                      width: 3,
-                    ),
+                    left: BorderSide(color: Colors.redAccent, width: 3),
                     right: BorderSide(
                       color: Color.fromARGB(255, 39, 135, 66),
                       width: 3,
@@ -187,10 +171,7 @@ class _BudgetViewState extends State<BudgetView> {
 
                     const SizedBox(
                       height: 60,
-                      child: VerticalDivider(
-                        color: Colors.white,
-                        thickness: 1,
-                      ),
+                      child: VerticalDivider(color: Colors.white, thickness: 1),
                     ),
 
                     // TOTAL INCOME
@@ -210,12 +191,7 @@ class _BudgetViewState extends State<BudgetView> {
                         Text(
                           "+£${totalIncome.toStringAsFixed(2)}",
                           style: TextStyle(
-                            color: const Color.fromARGB(
-                              255,
-                              39,
-                              135,
-                              66,
-                            ),
+                            color: const Color.fromARGB(255, 39, 135, 66),
                             fontWeight: FontWeight.bold,
                             fontSize: width * 0.045,
                           ),

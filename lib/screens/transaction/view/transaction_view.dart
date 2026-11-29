@@ -87,7 +87,7 @@ class _TransactionViewState extends State<TransactionView> {
       appBar: AppBar(
         backgroundColor: kPrimaryColor,
         elevation: 0,
-        title: CustomAppBar(width: width, text: 'Add Transaction'),
+        title: Text('Add Transaction'),
       ),
 
       body: SingleChildScrollView(
@@ -251,7 +251,6 @@ class _TransactionViewState extends State<TransactionView> {
                 ),
                 DropdownMenuItem(value: "Car fuel", child: Text("Car fuel")),
               ],
-            
             ),
 
             SizedBox(height: height * 0.025),
