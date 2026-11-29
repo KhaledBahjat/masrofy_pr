@@ -50,7 +50,7 @@ class _OnboardingViewState extends State<OnboardingView> {
   }
 
   void _finishOnboarding() {
-    GoRouter.of(context).pushReplacement(AppRoutes.kHomeView);
+    GoRouter.of(context).go(AppRoutes.kRootView);
   }
 
   @override
@@ -142,8 +142,8 @@ class _OnboardingViewState extends State<OnboardingView> {
                           // Page indicator
                           Row(
                             mainAxisAlignment: MainAxisAlignment.center,
-                            children: List.generate(_pages.length, (i) {
-                              final bool isActive = _currentPage == i;
+                            children: List.generate(_pages.length, (index) {
+                              final bool isActive = _currentPage == index;
                               return Container(
                                 margin: const EdgeInsets.symmetric(horizontal: 5),
                                 width: isActive ? width * 0.06 : width * 0.025,

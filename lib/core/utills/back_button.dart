@@ -1,5 +1,4 @@
 import 'package:go_router/go_router.dart';
-import 'package:masrofy/core/routes.dart';
 import 'package:material_ui/material_ui.dart';
 
 class Backbutton extends StatelessWidget {
@@ -16,7 +15,7 @@ class Backbutton extends StatelessWidget {
       height: width * 0.1,
       child: IconButton(
         onPressed: () {
-          (context).go(AppRoutes.kHomeView);
+          (context).pop();
         },
         icon: const Icon(Icons.arrow_back_ios_new, size: 16),
       ),

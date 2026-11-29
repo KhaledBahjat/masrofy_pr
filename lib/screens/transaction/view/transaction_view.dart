@@ -36,7 +36,7 @@ class _TransactionViewState extends State<TransactionView> {
       appBar: AppBar(
         backgroundColor: kPrimaryColor,
         elevation: 0,
-        title: CustomAppBar(width: width, text: 'Add Transaction'),
+        title: Text('Add Transaction'),
       ),
       body: SingleChildScrollView(
         padding: EdgeInsets.symmetric(horizontal: width * 0.06),
@@ -176,11 +176,6 @@ class _TransactionViewState extends State<TransactionView> {
                 ),
                 DropdownMenuItem(value: "Car fuel", child: Text("Car fuel")),
               ],
-              onChanged: (value) {
-                setState(() {
-                  selectedCategory = value!;
-                });
-              },
             ),
 
             SizedBox(height: height * 0.025),
@@ -274,7 +269,7 @@ class _TransactionViewState extends State<TransactionView> {
                 const SizedBox(width: 10),
                 Expanded(
                   child: ElevatedButton(
-                    onPressed: () => context.go(AppRoutes.kHomeView),
+                    onPressed: () => (context).go(AppRoutes.kRootView),
                     style: ElevatedButton.styleFrom(
                       backgroundColor: const Color(0xFF1E1E1E),
                       padding: const EdgeInsets.symmetric(vertical: 15),

@@ -22,7 +22,7 @@ class ProfileView extends StatelessWidget {
         automaticallyImplyLeading: false,
         backgroundColor: kPrimaryColor,
         elevation: 0,
-        title: CustomAppBar(width: width, text: 'Profile'),
+        title: Text('Profile'),
       ),
       body: SingleChildScrollView(
         padding: EdgeInsets.symmetric(
@@ -130,7 +130,7 @@ class ProfileView extends StatelessWidget {
               color: Colors.redAccent,
               iconColor: Colors.redAccent,
               onTap: () {
-                GoRouter.of(context).pushReplacement(AppRoutes.kWelcomeView);
+                GoRouter.of(context).pushReplacement(AppRoutes.kSplashView);
               },
             ),
           ],
